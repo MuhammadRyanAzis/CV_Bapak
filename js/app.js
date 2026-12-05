@@ -182,10 +182,10 @@
           <div>
             <div class="footer-title" data-i18n="footer.contactTitle">${t("footer.contactTitle")}</div>
             <ul class="footer-links">
-              <li>${esc(c.address)}</li>
+              <li><span class="mono" style="color:var(--amber-400);">Workshop (${esc(c.workshopArea)}):</span><br/>${esc(c.workshopAddress)}</li>
+              <li><span class="mono" style="color:var(--amber-400);">Office:</span> ${esc(c.address)}</li>
               <li><span class="mono" style="color:var(--amber-400);">Email:</span> <a href="mailto:${esc(c.email)}">${esc(c.email)}</a></li>
               <li><span class="mono" style="color:var(--amber-400);">Fax:</span> ${esc(c.fax)}</li>
-              <li><span class="mono" style="color:var(--amber-400);">Workshop:</span> ${esc(c.workshopArea)}</li>
             </ul>
           </div>
         </div>

@@ -12,6 +12,8 @@ window.VCW_DATA = {
     director: "H. Mochamad Soleh, S.H.",
     address: "Jl. Patiunus Lt. 2 No. 17, Krampyangan, Bugul Kidul, Kota Pasuruan, Jawa Timur",
     addressShort: "Jl. Patiunus Lt. 2 No. 17, Pasuruan",
+    workshopAddress: "Jl. Raya Ranggeh Wonojati No. 89, Depan Makam Plalangan, Kec. Gondang Wetan, Pasuruan, Jawa Timur",
+    workshopMapUrl: "https://www.google.com/maps/search/?api=1&query=Jl.+Raya+Ranggeh+Wonojati+No.+89+Plalangan+Gondang+Wetan+Pasuruan",
     workshopArea: "1.000 m²",
     email: "visindocitrawardhani@yahoo.com",
     fax: "(0343) 5611315",
