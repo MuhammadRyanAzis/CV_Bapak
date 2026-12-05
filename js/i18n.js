@@ -30,8 +30,8 @@ window.VCW_I18N = {
       photo1Tag: "ARSIP PROYEK · BOILER & BEJANA UAP",
       photo2Caption: "Erection cerobong (chimney stack) industri menggunakan mobile crane KATO.",
       photo2Tag: "ARSIP PROYEK · ERECTION & RIGGING",
-      photo3Caption: "Trial assembly & fabrikasi modul struktur serta pelat baja berat di workshop internal Pasuruan.",
-      photo3Tag: "WORKSHOP PASURUAN · TRIAL ASSEMBLY BAJA"
+      photo3Caption: "Trial assembly & fabrikasi ACHE Structure serta pelat baja berat di workshop internal Pasuruan.",
+      photo3Tag: "WORKSHOP PASURUAN · TRIAL ASSEMBLY ACHE STRUCTURE"
     },
     metrics: {
       expLabel: "Tahun Rekam Jejak",
@@ -66,7 +66,7 @@ window.VCW_I18N = {
       workshopLead: "Didukung mesin bending pipa boiler, plasma cutting, 24 trafo las termasuk GTAW/TIG, 11 unit tube expander, wall thickness gauge, pressure pump 50 kg/cm², dan lier angkat hingga 20 ton.",
       workshopBtn: "Lihat Katalog 35 Jenis Peralatan",
       workshopTourBtn: "Mulai Tur Workshop 1.000 m²",
-      workshopOverviewCap: "Pandangan menyeluruh area workshop 1.000 m² dengan crane angkat dan perakitan modul baja industri.",
+      workshopOverviewCap: "Pandangan menyeluruh area workshop 1.000 m² dengan crane angkat dan perakitan ACHE Structure industri.",
       ctaEyebrow: "SIAP BERKOLABORASI",
       ctaTitle: "Butuh Mitra Fabrikasi, Instalasi, atau Retubing Boiler?",
       ctaDesc: "Kirimkan ruang lingkup pekerjaan atau spesifikasi teknis proyek Anda. Tim teknik kami siap membantu perencanaan, fabrikasi di workshop, hingga instalasi dan commissioning di lokasi.",
@@ -170,8 +170,8 @@ window.VCW_I18N = {
       galleryEyebrow: "DOKUMENTASI WORKSHOP & LAPANGAN",
       galleryTitle: "Dari Fabrikasi Presisi hingga Erection di Site",
       galleryHint: "Klik foto mana pun untuk memperbesar & geser galeri",
-      jibTag: "WORKSHOP · JIB CRANE & FABRIKASI",
-      jibCap: "Penanganan modul pelat baja berat menggunakan fasilitas jib crane internal di workshop.",
+      jibTag: "WORKSHOP · JIB CRANE & FABRIKASI ACHE",
+      jibCap: "Penanganan ACHE & pelat baja berat menggunakan fasilitas jib crane internal di workshop.",
       emptyTitle: "Tidak ada proyek yang cocok",
       emptyDesc: "Coba ubah kata kunci pencarian atau tekan tombol Reset Filter."
     },
@@ -285,8 +285,8 @@ window.VCW_I18N = {
       photo1Tag: "PROJECT ARCHIVE · BOILER & STEAM VESSEL",
       photo2Caption: "Industrial chimney stack erection utilizing a KATO mobile crane.",
       photo2Tag: "PROJECT ARCHIVE · HEAVY ERECTION & RIGGING",
-      photo3Caption: "Full-scale steel structure and heavy plate module trial assembly inside our Pasuruan workshop.",
-      photo3Tag: "PASURUAN WORKSHOP · STEEL TRIAL ASSEMBLY"
+      photo3Caption: "Full-scale ACHE Structure and heavy steel plate trial assembly inside our Pasuruan workshop.",
+      photo3Tag: "PASURUAN WORKSHOP · ACHE STRUCTURE TRIAL ASSEMBLY"
     },
     metrics: {
       expLabel: "Years Track Record",
@@ -321,7 +321,7 @@ window.VCW_I18N = {
       workshopLead: "Equipped with boiler tube & plate bending machines, plasma cutting, 24 welding machines incl. GTAW/TIG, 11 boiler tube expanders, ultrasonic wall thickness gauge, 50 kg/cm² hydrotest pump, and 20-ton winches.",
       workshopBtn: "Browse 35 Equipment Types",
       workshopTourBtn: "Explore 1,000 m² Workshop Tour",
-      workshopOverviewCap: "High-angle overview of our 1,000 m² workshop with overhead lifting gear and heavy steel module assembly.",
+      workshopOverviewCap: "High-angle overview of our 1,000 m² workshop with overhead lifting gear and industrial ACHE Structure assembly.",
       ctaEyebrow: "READY TO COLLABORATE",
       ctaTitle: "Looking for a Fabrication, Installation, or Boiler Retubing Partner?",
       ctaDesc: "Share your technical scope and project requirements. Our engineering team supports planning, workshop fabrication, on-site erection, and commissioning.",
@@ -425,8 +425,8 @@ window.VCW_I18N = {
       galleryEyebrow: "WORKSHOP & FIELD DOCUMENTATION",
       galleryTitle: "From Precision Shop Fabrication to On-Site Erection",
       galleryHint: "Click any photo to zoom & browse the full-screen gallery",
-      jibTag: "WORKSHOP · JIB CRANE & FABRICATION",
-      jibCap: "Heavy welded steel plate module handling using our in-house workshop jib crane.",
+      jibTag: "WORKSHOP · JIB CRANE & ACHE FABRICATION",
+      jibCap: "Heavy ACHE & welded steel plate handling using our in-house workshop jib crane.",
       emptyTitle: "No matching projects found",
       emptyDesc: "Adjust your search terms or click Reset Filters."
     },
@@ -748,12 +748,12 @@ window.VCW_CONTENT = {
       id: "steel-assembly",
       src: "assets/images/workshop-steel-assembly.jpg",
       cats: ["fabrication", "area"],
-      tagId: "FABRIKASI BAJA · TRIAL ASSEMBLY",
-      tagEn: "STEEL FABRICATION · TRIAL ASSEMBLY",
-      titleId: "Perakitan Modul Struktur & Pelat Baja Berat",
-      titleEn: "Heavy Steel Structure & Plate Module Trial Assembly",
-      captionId: "Trial assembly penuh modul pelat dan rangka baja berpenopang cross-bracing di dalam workshop untuk memastikan akurasi dimensi sebelum pengiriman ke site.",
-      captionEn: "Full-scale workshop trial assembly of heavy steel plate modules and cross-braced structural frames to guarantee dimensional accuracy prior to site delivery.",
+      tagId: "FABRIKASI BAJA · TRIAL ASSEMBLY ACHE STRUCTURE",
+      tagEn: "STEEL FABRICATION · ACHE STRUCTURE TRIAL ASSEMBLY",
+      titleId: "Perakitan ACHE Structure & Pelat Baja Berat",
+      titleEn: "Heavy ACHE Structure & Steel Plate Trial Assembly",
+      captionId: "Trial assembly penuh ACHE Structure dan rangka baja berpenopang cross-bracing di dalam workshop untuk memastikan akurasi dimensi sebelum pengiriman ke site.",
+      captionEn: "Full-scale workshop trial assembly of ACHE Structure and cross-braced structural frames to guarantee dimensional accuracy prior to site delivery.",
       spanWide: true
     },
     {
@@ -776,20 +776,20 @@ window.VCW_CONTENT = {
       tagEn: "1,000 m² WORKSHOP · FLOOR OVERVIEW",
       titleId: "Area Produksi & Perakitan Workshop 1.000 m²",
       titleEn: "1,000 m² Fabrication & Assembly Floor Overview",
-      captionId: "Sudut pandang menyeluruh ruang kerja workshop yang menaungi area pengelasan, perakitan modul baja berskala besar, tabung gas potong, serta fasilitas angkat internal.",
-      captionEn: "High-angle view across our fabrication floor encompassing welding bays, large-scale steel module assembly, cutting gas stations, and internal hoisting systems.",
+      captionId: "Sudut pandang menyeluruh ruang kerja workshop yang menaungi area pengelasan, perakitan ACHE Structure berskala besar, tabung gas potong, serta fasilitas angkat internal.",
+      captionEn: "High-angle view across our fabrication floor encompassing welding bays, large-scale ACHE Structure assembly, cutting gas stations, and internal hoisting systems.",
       spanWide: false
     },
     {
       id: "jib-crane",
       src: "assets/images/workshop-jib-crane.jpg",
       cats: ["machinery", "fabrication"],
-      tagId: "RIGGING INTERNAL · JIB CRANE & MODUL BAJA",
-      tagEn: "IN-HOUSE RIGGING · JIB CRANE & STEEL MODULE",
-      titleId: "Sistem Jib Crane & Penanganan Modul Pelat Berat",
-      titleEn: "Jib Crane Handling & Heavy Plate Module Fabrication",
-      captionId: "Fasilitas jib crane internal untuk manuver dan perakitan modul pelat baja berat secara aman dan presisi di sepanjang jalur fabrikasi workshop.",
-      captionEn: "Dedicated internal jib crane supporting safe, precise positioning and assembly of heavy welded plate modules along the fabrication line.",
+      tagId: "RIGGING INTERNAL · JIB CRANE & ACHE",
+      tagEn: "IN-HOUSE RIGGING · JIB CRANE & ACHE",
+      titleId: "Sistem Jib Crane & Penanganan ACHE",
+      titleEn: "Jib Crane Handling & ACHE Fabrication",
+      captionId: "Fasilitas jib crane internal untuk manuver dan perakitan ACHE & pelat baja berat secara aman dan presisi di sepanjang jalur fabrikasi workshop.",
+      captionEn: "Dedicated internal jib crane supporting safe, precise positioning and assembly of heavy ACHE & welded steel plate components along the fabrication line.",
       spanWide: false
     },
     {

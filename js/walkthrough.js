@@ -17,10 +17,10 @@
       tagEn: "ST-01 · 1,000 m² FLOOR OVERVIEW",
       titleId: "Pandangan Menyeluruh Area Produksi Workshop 1.000 m²",
       titleEn: "High-Angle Overview of the 1,000 m² Fabrication Floor",
-      descId: "Menampilkan skala penuh area fabrikasi, jalur perakitan modul baja di sisi kanan, sistem gantry hoist di sisi kiri, serta zona jib crane dan machining di ujung area kerja.",
-      descEn: "Full overview of our fabrication floor showing the heavy steel trial-assembly bay on the right, gantry hoist frame on the left, and jib crane / machining zone at the far bay.",
+      descId: "Menampilkan skala penuh area fabrikasi, jalur perakitan ACHE Structure di sisi kanan, sistem gantry hoist di sisi kiri, serta zona jib crane dan machining di ujung area kerja.",
+      descEn: "Full overview of our fabrication floor showing the heavy ACHE Structure trial-assembly bay on the right, gantry hoist frame on the left, and jib crane / machining zone at the far bay.",
       hotspots: [
-        { type: "nav", target: "steel-assembly", x: 73, y: 56, labelId: "Trial Assembly Baja", labelEn: "Steel Trial Assembly" },
+        { type: "nav", target: "steel-assembly", x: 73, y: 56, labelId: "Trial Assembly ACHE", labelEn: "ACHE Trial Assembly" },
         { type: "nav", target: "jib-crane", x: 69, y: 20, labelId: "Zona Jib Crane", labelEn: "Jib Crane Bay" },
         { type: "nav", target: "radial-drilling", x: 56, y: 22, labelId: "Mesin Radial Drilling", labelEn: "Radial Drilling" },
         { type: "nav", target: "gantry-bay", x: 16, y: 44, labelId: "Area Gantry Hoist", labelEn: "Gantry Hoist Bay" }
@@ -32,22 +32,22 @@
       type: "photo",
       src: "assets/images/workshop-steel-assembly.jpg",
       mapX: 168, mapY: 168, fovAngle: -16,
-      shortId: "Trial Assembly Baja",
-      shortEn: "Steel Trial Assembly",
-      tagId: "ST-02 · FABRIKASI & TRIAL ASSEMBLY BAJA",
-      tagEn: "ST-02 · STEEL FABRICATION & TRIAL ASSEMBLY",
-      titleId: "Perakitan Modul Struktur & Pelat Baja Berat",
-      titleEn: "Full-Scale Heavy Steel Structure & Plate Module Assembly",
-      descId: "Perakitan uji coba (trial assembly) penuh di workshop untuk memastikan akurasi sambungan, kelurusan struktur cross-bracing, dan kesiapan pemasangan sebelum mobilisasi ke lokasi proyek.",
-      descEn: "Full-scale workshop trial assembly verifying weld fit-up, cross-bracing alignment, and dimensional precision prior to dispatch and on-site erection.",
+      shortId: "Trial Assembly ACHE",
+      shortEn: "ACHE Trial Assembly",
+      tagId: "ST-02 · FABRIKASI & TRIAL ASSEMBLY ACHE STRUCTURE",
+      tagEn: "ST-02 · ACHE STRUCTURE FABRICATION & TRIAL ASSEMBLY",
+      titleId: "Perakitan ACHE Structure & Pelat Baja Berat",
+      titleEn: "Full-Scale ACHE Structure & Heavy Steel Plate Assembly",
+      descId: "Perakitan uji coba (trial assembly) penuh ACHE Structure di workshop untuk memastikan akurasi sambungan, kelurusan struktur cross-bracing, dan kesiapan pemasangan sebelum mobilisasi ke lokasi proyek.",
+      descEn: "Full-scale workshop trial assembly of ACHE Structure verifying weld fit-up, cross-bracing alignment, and dimensional precision prior to dispatch and on-site erection.",
       hotspots: [
         {
           type: "info", x: 54, y: 38,
           labelId: "Inspeksi Dimensi & Bracing", labelEn: "Dimensional & Bracing QC",
-          titleId: "Full-Scale Trial Assembly di Workshop",
-          titleEn: "In-House Full-Scale Trial Assembly",
-          bodyId: "Setiap modul struktur dan pelat baja ditandai (marking kode perakitan) dan dirakit percobaan terlebih dahulu di bengkel 1.000 m² guna meminimalkan koreksi saat erection di pabrik klien.",
-          bodyEn: "Every steel frame and heavy plate module is systematically match-marked and trial-assembled inside our 1,000 m² workshop to eliminate fit-up delays during on-site plant erection."
+          titleId: "Full-Scale Trial Assembly ACHE Structure",
+          titleEn: "In-House Full-Scale ACHE Structure Trial Assembly",
+          bodyId: "Setiap ACHE Structure dan pelat baja ditandai (marking kode perakitan) dan dirakit percobaan terlebih dahulu di bengkel 1.000 m² guna meminimalkan koreksi saat erection di pabrik klien.",
+          bodyEn: "Every ACHE Structure and heavy steel plate assembly is systematically match-marked and trial-assembled inside our 1,000 m² workshop to eliminate fit-up delays during on-site plant erection."
         },
         { type: "nav", target: "jib-crane", x: 35, y: 46, labelId: "Dekati Jib Crane", labelEn: "Move to Jib Crane" },
         { type: "nav", target: "overview", x: 12, y: 60, labelId: "Kembali ke Overview", labelEn: "Back to Overview" }
@@ -59,14 +59,14 @@
       type: "photo",
       src: "assets/images/workshop-jib-crane.jpg",
       mapX: 190, mapY: 96, fovAngle: 128,
-      shortId: "Jib Crane & Modul Baja",
-      shortEn: "Jib Crane & Steel Module",
+      shortId: "Jib Crane & ACHE",
+      shortEn: "Jib Crane & ACHE",
       tagId: "ST-03 · RIGGING INTERNAL & JIB CRANE",
       tagEn: "ST-03 · IN-HOUSE RIGGING & JIB CRANE",
-      titleId: "Sistem Jib Crane & Penanganan Modul Pelat Berat",
-      titleEn: "Internal Jib Crane & Heavy Welded Plate Module Handling",
-      descId: "Unit jib crane kuning melayani langsung jalur perakitan modul pelat baja berat di sisi workshop sehingga pemosisian komponen berlangsung aman dan presisi.",
-      descEn: "Dedicated yellow workshop jib crane directly serving the heavy plate fabrication bay for safe, precise lifting and alignment of large steel modules.",
+      titleId: "Sistem Jib Crane & Penanganan ACHE",
+      titleEn: "Internal Jib Crane & Heavy ACHE Component Handling",
+      descId: "Unit jib crane kuning melayani langsung jalur perakitan ACHE & pelat baja berat di sisi workshop sehingga pemosisian komponen berlangsung aman dan presisi.",
+      descEn: "Dedicated yellow workshop jib crane directly serving the heavy ACHE & steel plate fabrication bay for safe, precise lifting and alignment of large components.",
       hotspots: [
         {
           type: "info", x: 31, y: 17,
@@ -76,7 +76,7 @@
           bodyId: "Selain jib crane dan gantry hoist di workshop, kami memiliki 47 unit alat angkat & rigging (lier hingga 20 ton, electric winch, dan chain block 2–10 ton) untuk fabrikasi maupun erection lapangan.",
           bodyEn: "Alongside our workshop jib crane and gantry hoists, we own 47 lifting & rigging units (winches up to 20 tons, electric hoists, and 2–10 ton chain blocks) for shop and site erection."
         },
-        { type: "nav", target: "steel-assembly", x: 66, y: 55, labelId: "Sisi Depan Modul Baja", labelEn: "Front of Steel Bay" },
+        { type: "nav", target: "steel-assembly", x: 66, y: 55, labelId: "Sisi Depan ACHE Structure", labelEn: "Front of ACHE Structure" },
         { type: "nav", target: "radial-drilling", x: 16, y: 68, labelId: "Mesin Radial Drilling", labelEn: "Radial Drilling Station" },
         { type: "nav", target: "gantry-bay", x: 86, y: 68, labelId: "Area Gantry Hoist", labelEn: "Gantry Hoist Bay" }
       ]
@@ -104,7 +104,7 @@
           bodyId: "Mampu mengerjakan pola lubang presisi pada komponen baja tebal dan flange bertekanan tinggi tanpa perlu sub-kontrak machining ke luar — mempercepat jadwal pengerjaan proyek.",
           bodyEn: "Enables accurate multi-hole patterns on heavy plates and high-pressure flanges entirely in-house — ensuring tighter QC and faster fabrication turnaround."
         },
-        { type: "nav", target: "jib-crane", x: 30, y: 15, labelId: "Jib Crane & Modul", labelEn: "Jib Crane & Module" },
+        { type: "nav", target: "jib-crane", x: 30, y: 15, labelId: "Jib Crane & ACHE", labelEn: "Jib Crane & ACHE" },
         { type: "nav", target: "gantry-bay", x: 78, y: 50, labelId: "Bentang Workshop", labelEn: "Main Gantry Bay" }
       ]
     },
@@ -131,7 +131,7 @@
           bodyId: "Struktur gantry hoist dan akses halaman luas memudahkan pemuatan komponen ke Truk PS 120, Pick Up Gran Max, maupun armada pengangkutan proyek lintas pulau.",
           bodyEn: "Overhead gantry framing and wide yard access streamline loading onto our PS 120 truck, Gran Max utility fleet, and inter-island project transport."
         },
-        { type: "nav", target: "steel-assembly", x: 17, y: 63, labelId: "Trial Assembly Baja", labelEn: "Steel Trial Assembly" },
+        { type: "nav", target: "steel-assembly", x: 17, y: 63, labelId: "Trial Assembly ACHE", labelEn: "ACHE Trial Assembly" },
         { type: "nav", target: "overview", x: 47, y: 74, labelId: "Pandangan Menyeluruh", labelEn: "Floor Overview" }
       ]
     }
@@ -215,9 +215,9 @@
                 <line x1="72" y1="14" x2="72" y2="256"/><line x1="130" y1="14" x2="130" y2="256"/><line x1="188" y1="14" x2="188" y2="256"/>
                 <line x1="14" y1="74" x2="246" y2="74"/><line x1="14" y1="135" x2="246" y2="135"/><line x1="14" y1="196" x2="246" y2="196"/>
               </g>
-              <!-- Right Zone: Steel Trial Assembly Bay -->
+              <!-- Right Zone: ACHE Structure Assembly Bay -->
               <rect x="150" y="114" width="84" height="122" fill="rgba(217,119,6,0.10)" stroke="#D97706" stroke-width="1.2" stroke-dasharray="4 3"/>
-              <text x="192" y="226" fill="#F59E0B" font-family="JetBrains Mono,monospace" font-size="7" text-anchor="middle">STEEL ASSEMBLY BAY</text>
+              <text x="192" y="226" fill="#F59E0B" font-family="JetBrains Mono,monospace" font-size="7" text-anchor="middle">ACHE ASSEMBLY BAY</text>
               <!-- Top-Right Zone: Radial Drilling & Jib Crane -->
               <rect x="150" y="26" width="84" height="82" fill="rgba(56,189,248,0.08)" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3 3"/>
               <text x="192" y="38" fill="#7DD3FC" font-family="JetBrains Mono,monospace" font-size="6.8" text-anchor="middle">MACHINING &amp; JIB</text>
