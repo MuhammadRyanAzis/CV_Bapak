@@ -27,8 +27,8 @@
           </h1>
           <p class="hero-desc" data-i18n="hero.desc"></p>
           <div class="hero-actions">
-            <a href="portofolio.html" class="btn btn--primary" data-i18n="hero.btnPortfolio">Jelajahi 184+ Portofolio</a>
-            <a href="kontak.html#rfq" class="btn btn--outline-light" data-i18n="hero.btnRfq">Ajukan Permintaan Penawaran</a>
+            <a href="/portofolio" class="btn btn--primary" data-i18n="hero.btnPortfolio">Jelajahi 184+ Portofolio</a>
+            <a href="/kontak#rfq" class="btn btn--outline-light" data-i18n="hero.btnRfq">Ajukan Permintaan Penawaran</a>
           </div>
           <div class="hero-badges">
             <span class="hero-pill"><span class="dot"></span> Boiler 3 – 125 T/Jam</span>
@@ -128,7 +128,7 @@
             <h2 class="section-title" data-i18n="home.servicesTitle"></h2>
             <p class="section-lead" data-i18n="home.servicesLead"></p>
           </div>
-          <a href="layanan.html" class="btn btn--outline" data-i18n="home.servicesAll"></a>
+          <a href="/layanan" class="btn btn--outline" data-i18n="home.servicesAll"></a>
         </div>
         <div class="grid-3" id="home-services"></div>
       </div>
@@ -143,7 +143,7 @@
             <h2 class="section-title" data-i18n="home.featuredTitle"></h2>
             <p class="section-lead" data-i18n="home.featuredLead"></p>
           </div>
-          <a href="portofolio.html" class="btn btn--dark" data-i18n="home.featuredAll"></a>
+          <a href="/portofolio" class="btn btn--dark" data-i18n="home.featuredAll"></a>
         </div>
         <div class="grid-3" id="home-featured"></div>
       </div>
@@ -171,7 +171,7 @@
             <h2 class="section-title" data-i18n="home.clientsTitle"></h2>
             <p class="section-lead" data-i18n="home.clientsLead"></p>
           </div>
-          <a href="klien.html" class="btn btn--outline" data-i18n="home.clientsAll"></a>
+          <a href="/klien" class="btn btn--outline" data-i18n="home.clientsAll"></a>
         </div>
         <div class="grid-4" id="home-clients"></div>
       </div>
@@ -187,8 +187,8 @@
             <p class="section-lead" style="margin-bottom:22px;" data-i18n="home.workshopLead"></p>
             <div class="grid-2" style="gap:12px;margin-bottom:24px;" id="home-equip-summary"></div>
             <div style="display:flex;flex-wrap:wrap;gap:10px;">
-              <a href="fasilitas.html#tur-workshop" class="btn btn--primary" data-i18n="home.workshopTourBtn"></a>
-              <a href="fasilitas.html#katalog-alat" class="btn btn--outline" data-i18n="home.workshopBtn"></a>
+              <a href="/fasilitas#tur-workshop" class="btn btn--primary" data-i18n="home.workshopTourBtn"></a>
+              <a href="/fasilitas#katalog-alat" class="btn btn--outline" data-i18n="home.workshopBtn"></a>
             </div>
           </div>
           <div class="reveal">
@@ -218,8 +218,8 @@
         <h2 class="section-title" data-i18n="home.ctaTitle"></h2>
         <p class="section-lead" style="margin-bottom:28px;" data-i18n="home.ctaDesc"></p>
         <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
-          <a href="kontak.html#rfq" class="btn btn--primary" data-i18n="home.ctaBtn"></a>
-          <a href="tentang.html" class="btn btn--outline-light" data-i18n="home.ctaSecondary"></a>
+          <a href="/kontak#rfq" class="btn btn--primary" data-i18n="home.ctaBtn"></a>
+          <a href="/tentang" class="btn btn--outline-light" data-i18n="home.ctaSecondary"></a>
         </div>
       </div>
     </section>
@@ -257,7 +257,7 @@
             <ul class="spec-list">
               ${(isEn ? s.specsEn : s.specsId).slice(0, 2).map(sp => `<li>${VCW.esc(sp)}</li>`).join("")}
             </ul>
-            <a class="card-link" href="portofolio.html?category=${s.key}">${VCW.t("services.viewProjects")} →</a>
+            <a class="card-link" href="/portofolio?category=${s.key}">${VCW.t("services.viewProjects")} →</a>
           </article>
         `).join("");
 
@@ -281,7 +281,7 @@
         // 5 Island Regions (clickable into filtered portfolio)
         const rHost = document.getElementById("home-regions");
         rHost.innerHTML = regions.map(r => `
-          <a href="portofolio.html?island=${encodeURIComponent(r.island)}" class="region-card">
+          <a href="/portofolio?island=${encodeURIComponent(r.island)}" class="region-card">
             <div class="region-num">${r.count}</div>
             <div class="region-name">${VCW.esc(isEn ? r.en : r.id)}</div>
             <div class="region-provs">${VCW.esc(r.provs)}</div>
@@ -303,7 +303,7 @@
         ];
         const chosen = highlightNames.map(n => VCW_DATA.clients.find(c => c.name === n)).filter(Boolean);
         cHost.innerHTML = chosen.map(c => `
-          <a href="portofolio.html?client=${encodeURIComponent(c.name)}" class="client-card">
+          <a href="/portofolio?client=${encodeURIComponent(c.name)}" class="client-card">
             <div class="client-top">
               <span class="client-name">${VCW.esc(c.name)}</span>
               <span class="badge badge--amber">${c.projects}×</span>

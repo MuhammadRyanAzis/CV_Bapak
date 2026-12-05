@@ -61,7 +61,7 @@
         // Top 6 repeat partners
         const top = VCW_DATA.clients.slice(0, 6);
         document.getElementById("top-clients").innerHTML = top.map((c, idx) => `
-          <a href="portofolio.html?client=${encodeURIComponent(c.name)}" class="card">
+          <a href="/portofolio?client=${encodeURIComponent(c.name)}" class="card">
             <div class="service-top">
               <span class="service-code">TOP 0${idx + 1}</span>
               <span class="badge badge--navy">${c.projects} ${VCW.esc(VCW.t("clients.projectsCount"))}</span>
@@ -87,7 +87,7 @@
           : VCW_DATA.clients.filter(c => c.sector === activeSector);
 
         document.getElementById("clients-grid").innerHTML = filtered.map(c => `
-          <a href="portofolio.html?client=${encodeURIComponent(c.name)}" class="client-card">
+          <a href="/portofolio?client=${encodeURIComponent(c.name)}" class="client-card">
             <div class="client-top">
               <span class="client-name">${VCW.esc(c.name)}</span>
               <span class="badge badge--amber">${c.projects} ${VCW.esc(VCW.t("clients.projectsCount"))}</span>

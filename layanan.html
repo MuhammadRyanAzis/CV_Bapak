@@ -136,8 +136,8 @@
               ${(isEn ? s.specsEn : s.specsId).map(sp => `<li>${VCW.esc(sp)}</li>`).join("")}
             </ul>
             <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:10px;padding-top:10px;">
-              <a href="portofolio.html?category=${s.key}" class="btn btn--dark btn--sm">${VCW.t("services.viewProjects")} (${s.count}) →</a>
-              <a href="kontak.html?scope=${s.key}#rfq" class="btn btn--outline btn--sm">${VCW.t("nav.cta")}</a>
+              <a href="/portofolio?category=${s.key}" class="btn btn--dark btn--sm">${VCW.t("services.viewProjects")} (${s.count}) →</a>
+              <a href="/kontak?scope=${s.key}#rfq" class="btn btn--outline btn--sm">${VCW.t("nav.cta")}</a>
             </div>
           </article>
         `).join("");

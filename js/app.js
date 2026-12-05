@@ -60,13 +60,13 @@
 
   function navItems() {
     return [
-      { id: "home", href: "index.html", key: "nav.home" },
-      { id: "about", href: "tentang.html", key: "nav.about" },
-      { id: "services", href: "layanan.html", key: "nav.services" },
-      { id: "portfolio", href: "portofolio.html", key: "nav.portfolio" },
-      { id: "clients", href: "klien.html", key: "nav.clients" },
-      { id: "facilities", href: "fasilitas.html", key: "nav.facilities" },
-      { id: "contact", href: "kontak.html", key: "nav.contact" }
+      { id: "home", href: "/", key: "nav.home" },
+      { id: "about", href: "/tentang", key: "nav.about" },
+      { id: "services", href: "/layanan", key: "nav.services" },
+      { id: "portfolio", href: "/portofolio", key: "nav.portfolio" },
+      { id: "clients", href: "/klien", key: "nav.clients" },
+      { id: "facilities", href: "/fasilitas", key: "nav.facilities" },
+      { id: "contact", href: "/kontak", key: "nav.contact" }
     ];
   }
 
@@ -79,7 +79,7 @@
     host.className = "site-header";
     host.innerHTML = `
       <div class="container nav-bar">
-        <a href="index.html" class="brand-link" aria-label="CV. Visindo Citra Wardhani">
+        <a href="/" class="brand-link" aria-label="CV. Visindo Citra Wardhani">
           ${brandSvg()}
           <span class="brand-text">
             <span class="brand-name">CV. VISINDO CITRA WARDHANI</span>
@@ -96,7 +96,7 @@
             <button type="button" class="lang-btn ${currentLang === "id" ? "is-active" : ""}" data-lang="id">ID</button>
             <button type="button" class="lang-btn ${currentLang === "en" ? "is-active" : ""}" data-lang="en">EN</button>
           </div>
-          <a href="kontak.html#rfq" class="btn btn--primary nav-cta" data-i18n="nav.cta">${t("nav.cta")}</a>
+          <a href="/kontak#rfq" class="btn btn--primary nav-cta" data-i18n="nav.cta">${t("nav.cta")}</a>
           <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
               <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
@@ -116,7 +116,7 @@
     }
     drawer.innerHTML = `
       ${items.map(it => `<a href="${it.href}" class="${it.id === active ? "is-active" : ""}" data-i18n="${it.key}"><span>${t(it.key)}</span><span>→</span></a>`).join("")}
-      <a href="kontak.html#rfq" class="drawer-cta" data-i18n="nav.cta">${t("nav.cta")}</a>
+      <a href="/kontak#rfq" class="drawer-cta" data-i18n="nav.cta">${t("nav.cta")}</a>
     `;
 
     // Toggle logic
@@ -153,7 +153,7 @@
       <div class="container">
         <div class="footer-grid">
           <div>
-            <a href="index.html" class="brand-link" style="margin-bottom:14px;">
+            <a href="/" class="brand-link" style="margin-bottom:14px;">
               ${brandSvg()}
               <span class="brand-text">
                 <span class="brand-name">CV. VISINDO CITRA WARDHANI</span>
@@ -171,12 +171,12 @@
           <div>
             <div class="footer-title" data-i18n="footer.capTitle">${t("footer.capTitle")}</div>
             <ul class="footer-links">
-              <li><a href="portofolio.html?category=boiler" data-i18n="categoriesShort.boiler">${t("categoriesShort.boiler")}</a></li>
-              <li><a href="portofolio.html?category=pressure-vessel" data-i18n="categoriesShort.pressure-vessel">${t("categoriesShort.pressure-vessel")}</a></li>
-              <li><a href="portofolio.html?category=construction" data-i18n="categoriesShort.construction">${t("categoriesShort.construction")}</a></li>
-              <li><a href="portofolio.html?category=machinery" data-i18n="categoriesShort.machinery">${t("categoriesShort.machinery")}</a></li>
-              <li><a href="portofolio.html?category=piping" data-i18n="categoriesShort.piping">${t("categoriesShort.piping")}</a></li>
-              <li><a href="portofolio.html?category=maintenance" data-i18n="categoriesShort.maintenance">${t("categoriesShort.maintenance")}</a></li>
+              <li><a href="/portofolio?category=boiler" data-i18n="categoriesShort.boiler">${t("categoriesShort.boiler")}</a></li>
+              <li><a href="/portofolio?category=pressure-vessel" data-i18n="categoriesShort.pressure-vessel">${t("categoriesShort.pressure-vessel")}</a></li>
+              <li><a href="/portofolio?category=construction" data-i18n="categoriesShort.construction">${t("categoriesShort.construction")}</a></li>
+              <li><a href="/portofolio?category=machinery" data-i18n="categoriesShort.machinery">${t("categoriesShort.machinery")}</a></li>
+              <li><a href="/portofolio?category=piping" data-i18n="categoriesShort.piping">${t("categoriesShort.piping")}</a></li>
+              <li><a href="/portofolio?category=maintenance" data-i18n="categoriesShort.maintenance">${t("categoriesShort.maintenance")}</a></li>
             </ul>
           </div>
           <div>
@@ -414,11 +414,26 @@
     initReveal
   };
 
+  function initFileProtocolFallback() {
+    if (window.location.protocol !== "file:") return;
+    document.addEventListener("click", e => {
+      const a = e.target.closest("a[href]");
+      if (!a) return;
+      const href = a.getAttribute("href");
+      if (!href || !href.startsWith("/")) return;
+      e.preventDefault();
+      const match = href.match(/^\/([^?#]*)(.*)$/);
+      const page = match && match[1] ? `${match[1]}.html` : "index.html";
+      window.location.href = page + (match ? match[2] : "");
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     renderHeader();
     renderFooter();
     injectBlueprint();
     initLightbox();
+    initFileProtocolFallback();
     applyTranslations();
     initReveal();
     initCounters();
