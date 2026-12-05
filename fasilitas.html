@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workshop, Tur Virtual & Peralatan Kerja — CV. Visindo Citra Wardhani</title>
+  <meta name="description" content="Tur virtual workshop fabrikasi 1.000 m² di Pasuruan beserta katalog 35 jenis peralatan kerja (125 unit) milik CV. Visindo Citra Wardhani." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect x='2' y='2' width='40' height='40' rx='8' fill='%230F1E2E' stroke='%23D97706' stroke-width='3'/%3E%3Cpath d='M10 14L16 30L22 14' fill='none' stroke='%23FFF' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M26 14H34M26 22H32M26 30H34' stroke='%23F59E0B' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="facilities">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-header" data-blueprint>
+      <div class="container">
+        <div class="eyebrow" data-i18n="facilities.eyebrow"></div>
+        <h1 data-i18n="facilities.title"></h1>
+        <p data-i18n="facilities.lead"></p>
+      </div>
+    </section>
+
+    <!-- Workshop Overview + In-House Heavy Machining Highlight -->
+    <section class="section">
+      <div class="container">
+        <div class="grid-2" style="align-items:center;">
+          <div class="reveal" style="display:grid;gap:16px;">
+            <div class="grid-2" style="gap:14px;">
+              <div class="card" style="padding:20px;">
+                <span class="badge badge--amber" style="align-self:flex-start;margin-bottom:8px;">OFFICE</span>
+                <h3 data-i18n="facilities.officeCardTitle"></h3>
+                <p style="margin:0;font-size:0.86rem;">Jl. Patiunus Lt. 2 No. 17, Krampyangan, Bugul Kidul, Kota Pasuruan</p>
+              </div>
+              <div class="card" style="padding:20px;background:var(--navy-900);color:#fff;">
+                <span class="badge badge--dark-amber" style="align-self:flex-start;margin-bottom:8px;">WORKSHOP</span>
+                <div class="mono" style="font-size:1.8rem;font-weight:700;color:var(--amber-400);line-height:1.1;">1.000 m²</div>
+                <div style="font-size:0.84rem;color:#cbd5e1;margin-top:4px;" data-i18n="facilities.workshopAreaLabel"></div>
+              </div>
+            </div>
+            <div class="grid-2" style="gap:14px;">
+              <div class="card" style="padding:18px;">
+                <div class="mono" style="font-size:1.7rem;font-weight:700;color:var(--navy-900);">35</div>
+                <div style="font-size:0.84rem;color:var(--ink-muted);" data-i18n="facilities.typesTotalLabel"></div>
+              </div>
+              <div class="card" style="padding:18px;">
+                <div class="mono" style="font-size:1.7rem;font-weight:700;color:var(--amber-600);">125</div>
+                <div style="font-size:0.84rem;color:var(--ink-muted);" data-i18n="facilities.unitsTotalLabel"></div>
+              </div>
+            </div>
+            <div class="privacy-box">
+              <strong style="color:var(--navy-900);display:block;margin-bottom:4px;" data-i18n="facilities.machiningHighlightTitle"></strong>
+              <span data-i18n="facilities.machiningHighlightDesc"></span>
+            </div>
+          </div>
+
+          <figure class="photo-frame photo-frame--light reveal" style="margin:0;"
+            data-lightbox-group="tour-highlight"
+            data-lightbox-src="assets/images/workshop-radial-drilling.jpg"
+            data-lightbox-tag="MACHINING · RADIAL DRILLING Z3050×16I"
+            data-lightbox-caption-key="facilities.machiningHighlightDesc">
+            <div class="photo-media" style="aspect-ratio:16/10;">
+              <img src="assets/images/workshop-radial-drilling.jpg" alt="Mesin Radial Drilling Z3050x16I dan Jib Crane di Workshop Pasuruan" loading="eager" />
+              <span class="photo-zoom-hint" aria-hidden="true">⤢</span>
+            </div>
+            <figcaption class="photo-caption">
+              <span class="photo-tag">MACHINING · RADIAL DRILLING Z3050×16I & JIB CRANE</span>
+              <p data-i18n="facilities.machiningHighlightDesc"></p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Virtual Walkthrough 1.000 m² (Pan / Zoom / Hotspots / Blueprint) -->
+    <section class="section section--dark" id="tur-workshop">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow" data-i18n="facilities.tourEyebrow"></div>
+          <h2 class="section-title" data-i18n="facilities.tourTitle"></h2>
+          <p class="section-lead" data-i18n="facilities.tourLead"></p>
+        </div>
+
+        <!-- Virtual Walkthrough Stage + SVG Floorplan + 5-Thumb Strip -->
+        <div id="vcw-walkthrough" class="reveal" style="margin-bottom:44px;"></div>
+
+        <!-- Secondary Filterable Card Gallery Mode -->
+        <div style="border-top:1px solid rgba(255,255,255,0.12);padding-top:28px;">
+          <p style="margin:0 0 14px;font-size:0.9rem;color:#cbd5e1;" data-i18n="facilities.wtGallerySub"></p>
+          <div class="pill-bar reveal" id="tour-pills"></div>
+          <div class="tour-bento" id="tour-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Equipment Catalog (35 Types / 125 Units) -->
+    <section class="section section--surface" id="katalog-alat">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow" data-i18n="facilities.catalogEyebrow"></div>
+          <h2 class="section-title" data-i18n="facilities.catalogTitle"></h2>
+        </div>
+        <div class="filter-panel">
+          <div style="display:grid;grid-template-columns:1fr;gap:14px;">
+            <input type="search" id="eq-search" class="input" data-i18n-placeholder="facilities.searchPlaceholder" aria-label="Search equipment" />
+            <div class="pill-bar" id="eq-pills" style="margin:0;"></div>
+          </div>
+        </div>
+        <div class="grid-3" id="eq-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/walkthrough.js"></script>
+  <script>
+    (function () {
+      let activeCat = "all";
+      let query = "";
+      let activeTour = "all";
+      const cats = ["all", "lifting", "fabrication", "welding", "boiler-test", "fleet", "power"];
+      const tourFilters = [
+        { key: "all", i18n: "facilities.tourAll" },
+        { key: "area", i18n: "facilities.tourArea" },
+        { key: "fabrication", i18n: "facilities.tourFab" },
+        { key: "machinery", i18n: "facilities.tourMach" }
+      ];
+
+      function renderTour() {
+        const isEn = VCW.getLang() === "en";
+        const allPhotos = VCW_CONTENT.workshopTour;
+
+        document.getElementById("tour-pills").innerHTML = tourFilters.map(f => {
+          const cnt = f.key === "all" ? allPhotos.length : allPhotos.filter(p => p.cats.includes(f.key)).length;
+          return `<button type="button" class="filter-pill ${activeTour === f.key ? "is-active" : ""}" data-tour="${f.key}"
+            style="${activeTour === f.key ? "background:var(--amber-500);border-color:var(--amber-500);color:#fff;" : "background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.2);color:#e2e8f0;"}">
+            ${VCW.esc(VCW.t(f.i18n))} (${cnt})
+          </button>`;
+        }).join("");
+
+        const list = activeTour === "all" ? allPhotos : allPhotos.filter(p => p.cats.includes(activeTour));
+        document.getElementById("tour-grid").innerHTML = list.map((p, idx) => {
+          const isWide = activeTour === "all" && p.spanWide;
+          const tag = isEn ? p.tagEn : p.tagId;
+          const title = isEn ? p.titleEn : p.titleId;
+          const cap = isEn ? p.captionEn : p.captionId;
+          return `
+            <figure class="photo-frame ${isWide ? "photo-frame--wide" : ""}" style="margin:0;"
+              data-lightbox-group="tour"
+              data-lightbox-src="${p.src}"
+              data-lightbox-tag="${VCW.esc(tag)}"
+              data-lightbox-caption="${VCW.esc(title + " — " + cap)}">
+              <div class="photo-media">
+                <img src="${p.src}" alt="${VCW.esc(title)}" loading="${idx < 2 ? "eager" : "lazy"}" />
+                <span class="photo-zoom-hint" aria-hidden="true">⤢</span>
+              </div>
+              <figcaption class="photo-caption">
+                <span class="photo-tag">${VCW.esc(tag)}</span>
+                <strong style="display:block;color:#fff;font-size:0.95rem;margin-bottom:4px;font-family:var(--font-display);">${VCW.esc(title)}</strong>
+                <p>${VCW.esc(cap)}</p>
+              </figcaption>
+            </figure>`;
+        }).join("");
+      }
+
+      function renderEquipment() {
+        const isEn = VCW.getLang() === "en";
+
+        document.getElementById("eq-pills").innerHTML = cats.map(c => {
+          const units = c === "all"
+            ? VCW_DATA.equipment.reduce((a, b) => a + b.qty, 0)
+            : VCW_DATA.equipment.filter(e => e.cat === c).reduce((a, b) => a + b.qty, 0);
+          return `<button type="button" class="filter-pill ${activeCat === c ? "is-active" : ""}" data-cat="${c}">
+            ${VCW.esc(VCW.t("equipCats." + c))} (${units})
+          </button>`;
+        }).join("");
+
+        const q = query.trim().toLowerCase();
+        const list = VCW_DATA.equipment.filter(e => {
+          if (activeCat !== "all" && e.cat !== activeCat) return false;
+          if (q) {
+            const hay = `${e.nameId} ${e.nameEn} ${e.spec}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        const maxQty = 16;
+        document.getElementById("eq-grid").innerHTML = list.map(e => {
+          const pct = Math.max(8, Math.round((e.qty / maxQty) * 100));
+          return `
+            <article class="equip-card">
+              <div class="client-top">
+                <div>
+                  <span class="badge badge--navy" style="margin-bottom:6px;">${VCW.esc(VCW.t("equipCats." + e.cat))}</span>
+                  <h3 style="font-size:1.02rem;margin:0;">${VCW.esc(isEn ? e.nameEn : e.nameId)}</h3>
+                </div>
+                <span class="equip-qty">${e.qty} ${VCW.esc(VCW.t("facilities.unitWord"))}</span>
+              </div>
+              <div class="mono" style="font-size:0.76rem;color:var(--ink-soft);">${VCW.esc(e.spec)}</div>
+              <div class="qty-bar"><div class="qty-bar-fill" style="width:${pct}%"></div></div>
+            </article>`;
+        }).join("");
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        document.getElementById("tour-pills").addEventListener("click", e => {
+          const btn = e.target.closest("[data-tour]");
+          if (!btn) return;
+          activeTour = btn.dataset.tour;
+          renderTour();
+        });
+        document.getElementById("eq-search").addEventListener("input", e => {
+          query = e.target.value;
+          renderEquipment();
+        });
+        document.getElementById("eq-pills").addEventListener("click", e => {
+          const btn = e.target.closest("[data-cat]");
+          if (!btn) return;
+          activeCat = btn.dataset.cat;
+          renderEquipment();
+        });
+        renderTour();
+        renderEquipment();
+        VCW.onLangChange(() => {
+          renderTour();
+          renderEquipment();
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

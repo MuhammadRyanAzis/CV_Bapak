@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak & Permintaan Penawaran (RFQ) — CV. Visindo Citra Wardhani</title>
+  <meta name="description" content="Hubungi CV. Visindo Citra Wardhani di Pasuruan atau ajukan Request for Quotation (RFQ) untuk proyek boiler, bejana tekan, perpipaan, dan konstruksi baja." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect x='2' y='2' width='40' height='40' rx='8' fill='%230F1E2E' stroke='%23D97706' stroke-width='3'/%3E%3Cpath d='M10 14L16 30L22 14' fill='none' stroke='%23FFF' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M26 14H34M26 22H32M26 30H34' stroke='%23F59E0B' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="contact">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-header" data-blueprint>
+      <div class="container">
+        <div class="eyebrow" data-i18n="contact.eyebrow"></div>
+        <h1 data-i18n="contact.title"></h1>
+        <p data-i18n="contact.lead"></p>
+      </div>
+    </section>
+
+    <section class="section" id="rfq">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Left: Official Public Contact Channels & Map -->
+          <div class="reveal">
+            <h2 class="section-title" style="font-size:1.55rem;margin-bottom:18px;" data-i18n="contact.infoTitle"></h2>
+            <div class="contact-list">
+              <div class="contact-item">
+                <label data-i18n="contact.officeLabel"></label>
+                <p>Jl. Patiunus Lt. 2 No. 17, Krampyangan, Bugul Kidul, Kota Pasuruan, Jawa Timur</p>
+              </div>
+              <div class="contact-item">
+                <label data-i18n="contact.emailLabel"></label>
+                <a href="mailto:visindocitrawardhani@yahoo.com">visindocitrawardhani@yahoo.com</a>
+              </div>
+              <div class="contact-item">
+                <label data-i18n="contact.faxLabel"></label>
+                <p class="mono">(0343) 5611315</p>
+              </div>
+              <div class="contact-item">
+                <label data-i18n="contact.directorLabel"></label>
+                <p>H. Mochamad Soleh, S.H.</p>
+              </div>
+            </div>
+
+            <div class="privacy-box" style="margin-bottom:22px;" data-i18n="contact.privacyNote"></div>
+
+            <!-- Real Workshop Site Visit Card (Foto 3) -->
+            <figure class="photo-frame photo-frame--light" style="margin:0 0 22px;"
+              data-lightbox-group="contact-workshop"
+              data-lightbox-src="assets/images/workshop-gantry-bay.jpg"
+              data-lightbox-tag="WORKSHOP 1.000 m² · PASURUAN"
+              data-lightbox-caption-key="contact.visitDesc">
+              <div class="photo-media" style="aspect-ratio:16/9;">
+                <img src="assets/images/workshop-gantry-bay.jpg" alt="Workshop Fabrikasi 1.000 m² CV. Visindo Citra Wardhani Pasuruan" loading="lazy" />
+                <span class="photo-zoom-hint" aria-hidden="true">⤢</span>
+              </div>
+              <figcaption class="photo-caption">
+                <span class="photo-tag" data-i18n="contact.visitTitle"></span>
+                <p style="margin-bottom:8px;" data-i18n="contact.visitDesc"></p>
+                <a href="fasilitas.html#tur-workshop" style="font-size:0.8rem;font-weight:700;color:var(--amber-400);" data-i18n="contact.visitBtn"></a>
+              </figcaption>
+            </figure>
+
+            <div class="mono" style="font-size:0.74rem;color:var(--ink-soft);margin-bottom:8px;" data-i18n="contact.mapTitle"></div>
+            <div class="map-frame">
+              <iframe
+                title="Peta Lokasi CV. Visindo Citra Wardhani — Krampyangan, Bugul Kidul, Pasuruan"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=112.900%2C-7.665%2C112.935%2C-7.635&layer=mapnik&marker=-7.649%2C112.918"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+
+          <!-- Right: Interactive RFQ Form Builder -->
+          <div class="card reveal" style="padding:clamp(22px,3vw,34px);border-top:4px solid var(--amber-500);">
+            <h2 class="section-title" style="font-size:1.55rem;" data-i18n="contact.formTitle"></h2>
+            <p class="section-lead" style="margin-bottom:22px;font-size:0.93rem;" data-i18n="contact.formLead"></p>
+
+            <form id="rfq-form" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="rfq-name" data-i18n="contact.fName"></label>
+                  <input id="rfq-name" type="text" class="input" required />
+                </div>
+                <div class="field">
+                  <label for="rfq-company" data-i18n="contact.fCompany"></label>
+                  <input id="rfq-company" type="text" class="input" required />
+                </div>
+                <div class="field">
+                  <label for="rfq-email" data-i18n="contact.fEmail"></label>
+                  <input id="rfq-email" type="email" class="input" required />
+                </div>
+                <div class="field">
+                  <label for="rfq-location" data-i18n="contact.fLocation"></label>
+                  <input id="rfq-location" type="text" class="input" required />
+                </div>
+                <div class="field field--full">
+                  <label for="rfq-scope" data-i18n="contact.fScope"></label>
+                  <select id="rfq-scope" class="select" required></select>
+                </div>
+                <div class="field field--full">
+                  <label for="rfq-details" data-i18n="contact.fDetails"></label>
+                  <textarea id="rfq-details" class="textarea" data-i18n-placeholder="contact.fDetailsPh" required></textarea>
+                </div>
+              </div>
+
+              <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:20px;">
+                <button type="submit" class="btn btn--primary" data-i18n="contact.btnEmail"></button>
+                <button type="button" id="rfq-copy" class="btn btn--outline" data-i18n="contact.btnCopy"></button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    (function () {
+      const scopes = ["boiler", "pressure-vessel", "construction", "machinery", "piping", "maintenance"];
+
+      function fillScopes() {
+        const sel = document.getElementById("rfq-scope");
+        const current = sel.value || new URLSearchParams(window.location.search).get("scope") || "boiler";
+        sel.innerHTML = scopes.map(s => `<option value="${s}">${VCW.esc(VCW.t("categories." + s))}</option>`).join("");
+        if (scopes.includes(current)) sel.value = current;
+      }
+
+      function buildRfqText() {
+        const name = document.getElementById("rfq-name").value.trim() || "-";
+        const company = document.getElementById("rfq-company").value.trim() || "-";
+        const email = document.getElementById("rfq-email").value.trim() || "-";
+        const loc = document.getElementById("rfq-location").value.trim() || "-";
+        const scopeKey = document.getElementById("rfq-scope").value;
+        const scopeLabel = VCW.t("categories." + scopeKey);
+        const details = document.getElementById("rfq-details").value.trim() || "-";
+
+        const subject = `[RFQ] ${scopeLabel} — ${company}`;
+        const body = [
+          "Kepada Yth. CV. Visindo Citra Wardhani,",
+          "",
+          "Berikut informasi permintaan penawaran (RFQ) proyek:",
+          `- Nama & Jabatan : ${name}`,
+          `- Perusahaan     : ${company}`,
+          `- Email          : ${email}`,
+          `- Lokasi Proyek  : ${loc}`,
+          `- Kategori Kerja : ${scopeLabel}`,
+          "",
+          "Spesifikasi / Rincian Kebutuhan:",
+          details,
+          "",
+          "Mohon informasi tindak lanjut dan jadwal diskusi teknis. Terima kasih."
+        ].join("\n");
+
+        return { subject, body };
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        fillScopes();
+        VCW.onLangChange(fillScopes);
+
+        document.getElementById("rfq-form").addEventListener("submit", e => {
+          e.preventDefault();
+          const form = e.target;
+          if (!form.reportValidity()) return;
+          const { subject, body } = buildRfqText();
+          const mailto = `mailto:visindocitrawardhani@yahoo.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+          window.location.href = mailto;
+          VCW.toast(VCW.t("contact.sentToast"));
+        });
+
+        document.getElementById("rfq-copy").addEventListener("click", () => {
+          const { subject, body } = buildRfqText();
+          const full = `${subject}\n\n${body}`;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(full).then(() => VCW.toast(VCW.t("contact.copiedToast")));
+          } else {
+            const ta = document.createElement("textarea");
+            ta.value = full;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            ta.remove();
+            VCW.toast(VCW.t("contact.copiedToast"));
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

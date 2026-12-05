@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Klien & Sektor Industri — CV. Visindo Citra Wardhani</title>
+  <meta name="description" content="59 klien industri nasional, BUMN, dan mitra internasional yang mempercayakan proyek boiler, bejana tekan, dan konstruksi kepada CV. Visindo Citra Wardhani." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect x='2' y='2' width='40' height='40' rx='8' fill='%230F1E2E' stroke='%23D97706' stroke-width='3'/%3E%3Cpath d='M10 14L16 30L22 14' fill='none' stroke='%23FFF' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M26 14H34M26 22H32M26 30H34' stroke='%23F59E0B' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="clients">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-header" data-blueprint>
+      <div class="container">
+        <div class="eyebrow" data-i18n="clients.eyebrow"></div>
+        <h1 data-i18n="clients.title"></h1>
+        <p data-i18n="clients.lead"></p>
+      </div>
+    </section>
+
+    <!-- Top Repeat Partners -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">REPEAT ORDER · LONG-TERM TRUST</div>
+          <h2 class="section-title" data-i18n="clients.topTitle"></h2>
+        </div>
+        <div class="grid-3" id="top-clients"></div>
+      </div>
+    </section>
+
+    <!-- Full Interactive Sector Directory -->
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">DIREKTORI LENGKAP · 59 ENTITAS</div>
+          <h2 class="section-title" data-i18n="clients.directoryTitle"></h2>
+        </div>
+        <div class="pill-bar" id="sector-pills"></div>
+        <div class="grid-3" id="clients-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    (function () {
+      let activeSector = "all";
+      const sectors = ["all", "chemical", "fnb", "sugar", "palm-oil", "power", "international-bumn", "manufacturing"];
+
+      function renderClients() {
+        // Top 6 repeat partners
+        const top = VCW_DATA.clients.slice(0, 6);
+        document.getElementById("top-clients").innerHTML = top.map((c, idx) => `
+          <a href="portofolio.html?client=${encodeURIComponent(c.name)}" class="card">
+            <div class="service-top">
+              <span class="service-code">TOP 0${idx + 1}</span>
+              <span class="badge badge--navy">${c.projects} ${VCW.esc(VCW.t("clients.projectsCount"))}</span>
+            </div>
+            <h3>${VCW.esc(c.name)}</h3>
+            <p style="margin-bottom:8px;">${VCW.esc(VCW.t("sectors." + c.sector))}</p>
+            <div class="mono" style="font-size:0.78rem;color:var(--amber-600);margin-bottom:14px;">${VCW.esc(c.span)} · ${VCW.esc(c.locations.join(" / "))}</div>
+            <span class="card-link">${VCW.esc(VCW.t("clients.viewClientProjects"))}</span>
+          </a>
+        `).join("");
+
+        // Sector filter pills
+        document.getElementById("sector-pills").innerHTML = sectors.map(s => {
+          const count = s === "all" ? VCW_DATA.clients.length : VCW_DATA.clients.filter(c => c.sector === s).length;
+          return `<button type="button" class="filter-pill ${activeSector === s ? "is-active" : ""}" data-sector="${s}">
+            ${VCW.esc(VCW.t("sectors." + s))} (${count})
+          </button>`;
+        }).join("");
+
+        // Directory cards
+        const filtered = activeSector === "all"
+          ? VCW_DATA.clients
+          : VCW_DATA.clients.filter(c => c.sector === activeSector);
+
+        document.getElementById("clients-grid").innerHTML = filtered.map(c => `
+          <a href="portofolio.html?client=${encodeURIComponent(c.name)}" class="client-card">
+            <div class="client-top">
+              <span class="client-name">${VCW.esc(c.name)}</span>
+              <span class="badge badge--amber">${c.projects} ${VCW.esc(VCW.t("clients.projectsCount"))}</span>
+            </div>
+            <div class="mono" style="font-size:0.74rem;color:var(--ink-soft);">${VCW.esc(c.span)} · ${VCW.esc(c.locations[0] || "")}</div>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:8px;border-top:1px dashed var(--border);">
+              <span style="font-size:0.78rem;color:var(--ink-muted);">${VCW.esc(VCW.t("sectors." + c.sector))}</span>
+              <span style="font-size:0.8rem;font-weight:700;color:var(--navy-900);white-space:nowrap;">${VCW.esc(VCW.t("clients.viewClientProjects"))}</span>
+            </div>
+          </a>
+        `).join("");
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        document.getElementById("sector-pills").addEventListener("click", e => {
+          const btn = e.target.closest("[data-sector]");
+          if (!btn) return;
+          activeSector = btn.dataset.sector;
+          renderClients();
+        });
+        renderClients();
+        VCW.onLangChange(renderClients);
+      });
+    })();
+  </script>
+</body>
+</html>

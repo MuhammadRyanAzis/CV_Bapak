@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tentang & Struktur Organisasi — CV. Visindo Citra Wardhani</title>
+  <meta name="description" content="Profil perusahaan, 10 nilai inti, rekam jejak pendiri, struktur organisasi interaktif, dan ringkasan legalitas CV. Visindo Citra Wardhani." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect x='2' y='2' width='40' height='40' rx='8' fill='%230F1E2E' stroke='%23D97706' stroke-width='3'/%3E%3Cpath d='M10 14L16 30L22 14' fill='none' stroke='%23FFF' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M26 14H34M26 22H32M26 30H34' stroke='%23F59E0B' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="about">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-header" data-blueprint>
+      <div class="container">
+        <div class="eyebrow" data-i18n="about.eyebrow"></div>
+        <h1 data-i18n="about.title"></h1>
+        <p data-i18n="about.lead"></p>
+      </div>
+    </section>
+
+    <!-- Selintas Pandang & Photo -->
+    <section class="section">
+      <div class="container">
+        <div class="grid-2" style="align-items:start;">
+          <div class="reveal">
+            <div class="eyebrow" data-i18n="about.overviewTitle"></div>
+            <h2 class="section-title">CV. Visindo Citra Wardhani</h2>
+            <p style="color:var(--ink-muted);" data-i18n="about.overviewP1"></p>
+            <p style="color:var(--ink-muted);" data-i18n="about.overviewP2"></p>
+            <p style="color:var(--ink-muted);" data-i18n="about.overviewP3"></p>
+            <div class="card" style="background:var(--navy-900);color:#fff;border-left:4px solid var(--amber-500);margin-top:20px;">
+              <h3 style="color:var(--amber-400);" data-i18n="about.qualityTitle"></h3>
+              <p style="color:#cbd5e1;margin:0;" data-i18n="about.qualityDesc"></p>
+            </div>
+          </div>
+          <div class="reveal" style="display:flex;flex-direction:column;gap:16px;">
+            <figure class="photo-frame" style="margin:0;"
+              data-lightbox-src="assets/images/chimney-erection.jpg"
+              data-lightbox-caption-key="hero.photo2Caption">
+              <div class="photo-media" style="aspect-ratio:4/3;">
+                <img src="assets/images/chimney-erection.jpg" alt="Erection Cerobong Industri KATO Crane" loading="lazy" />
+                <span class="photo-zoom-hint" aria-hidden="true">⤢</span>
+              </div>
+              <figcaption class="photo-caption">
+                <span class="photo-tag" data-i18n="hero.photo2Tag"></span>
+                <p data-i18n="hero.photo2Caption"></p>
+              </figcaption>
+            </figure>
+            <div class="card" style="padding:18px 20px;">
+              <div class="mono" style="font-size:0.74rem;color:var(--amber-600);margin-bottom:8px;">IDENTITAS RINGKAS · CORPORATE PROFILE</div>
+              <div style="display:grid;gap:8px;font-size:0.88rem;">
+                <div><strong>Direktur Utama:</strong> H. Mochamad Soleh, S.H.</div>
+                <div><strong>Kantor & Workshop:</strong> Jl. Patiunus Lt. 2 No. 17, Krampyangan, Bugul Kidul, Kota Pasuruan</div>
+                <div><strong>Luas Workshop:</strong> 1.000 m² (125 Unit Peralatan)</div>
+                <div><strong>Badan Hukum:</strong> Perseroan Komanditer (CV), Est. 2003</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 Core Values -->
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow" data-i18n="about.valuesEyebrow"></div>
+          <h2 class="section-title" data-i18n="about.valuesTitle"></h2>
+        </div>
+        <div class="values-grid" id="about-values"></div>
+      </div>
+    </section>
+
+    <!-- Heritage Timeline -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow" data-i18n="about.heritageEyebrow"></div>
+          <h2 class="section-title" data-i18n="about.heritageTitle"></h2>
+          <p class="section-lead" data-i18n="about.heritageLead"></p>
+        </div>
+        <div class="timeline" id="about-heritage"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Organization Chart (Page 7) -->
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow" data-i18n="about.orgEyebrow"></div>
+          <h2 class="section-title" data-i18n="about.orgTitle"></h2>
+          <p class="section-lead" data-i18n="about.orgLead"></p>
+        </div>
+        <div class="org-layout reveal">
+          <div class="org-tree-wrap">
+            <div class="org-tree" id="org-tree">
+              <button type="button" class="org-node org-node--top is-active" data-org="dirut">DIREKTUR UTAMA</button>
+              <div class="org-connector-v"></div>
+              <div class="org-branches">
+                <div class="org-branch">
+                  <button type="button" class="org-node" data-org="dirtek">DIREKTUR TEKNIK</button>
+                  <div class="org-children">
+                    <button type="button" class="org-node" data-org="perencanaan">TEAM PERENCANAAN</button>
+                    <button type="button" class="org-node" data-org="operasional">KABAG OPERASIONAL<br/><small>Manajer Proyek</small></button>
+                    <button type="button" class="org-node" data-org="teknik">KABAG TEKNIK<br/><small>Staf Teknik</small></button>
+                  </div>
+                </div>
+                <div class="org-branch">
+                  <button type="button" class="org-node" data-org="diradm">DIREKTUR ADM. & KEUANGAN</button>
+                  <div class="org-children">
+                    <button type="button" class="org-node" data-org="keuangan">KABAG KEUANGAN & UMUM<br/><small>Staf</small></button>
+                    <button type="button" class="org-node" data-org="administrasi">KABAG ADMINISTRASI<br/><small>Staf</small></button>
+                    <button type="button" class="org-node" data-org="pemasaran">KABAG PEMASARAN<br/><small>Staf</small></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <aside class="org-detail-panel" id="org-detail" aria-live="polite"></aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Safe Legal Standing -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow" data-i18n="about.legalEyebrow"></div>
+          <h2 class="section-title" data-i18n="about.legalTitle"></h2>
+        </div>
+        <div class="grid-2" id="about-legal" style="margin-bottom:24px;"></div>
+        <div class="privacy-box reveal" data-i18n="about.legalNote"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    (function () {
+      let activeOrgKey = "dirut";
+
+      function renderOrgDetail() {
+        const isEn = VCW.getLang() === "en";
+        const node = VCW_CONTENT.orgNodes[activeOrgKey];
+        const panel = document.getElementById("org-detail");
+        panel.innerHTML = `
+          <div class="mono" style="font-size:0.72rem;color:var(--amber-400);letter-spacing:0.08em;margin-bottom:8px;">
+            ${VCW.esc(VCW.t("about.orgHint").toUpperCase())}
+          </div>
+          <h3>${VCW.esc(isEn ? node.titleEn : node.titleId)}</h3>
+          ${node.person ? `<div class="badge badge--dark-amber" style="margin-bottom:14px;">${VCW.esc(node.person)}</div>` : ""}
+          <p>${VCW.esc(isEn ? node.descEn : node.descId)}</p>
+        `;
+        document.querySelectorAll("#org-tree [data-org]").forEach(btn => {
+          btn.classList.toggle("is-active", btn.dataset.org === activeOrgKey);
+        });
+      }
+
+      function renderAbout() {
+        const isEn = VCW.getLang() === "en";
+
+        document.getElementById("about-values").innerHTML = VCW_CONTENT.coreValues.map(v => `
+          <article class="value-card">
+            <div class="value-num">${v.num}</div>
+            <h4>${VCW.esc(isEn ? v.en : v.id)}</h4>
+            <p>${VCW.esc(isEn ? v.descEn : v.descId)}</p>
+          </article>
+        `).join("");
+
+        document.getElementById("about-heritage").innerHTML = VCW_CONTENT.heritage.map(h => `
+          <article class="timeline-item">
+            <div class="timeline-year">${VCW.esc(h.year)}</div>
+            <h3>${VCW.esc(isEn ? h.titleEn : h.titleId)}</h3>
+            <p style="margin:0;color:var(--ink-muted);font-size:0.93rem;">${VCW.esc(isEn ? h.descEn : h.descId)}</p>
+          </article>
+        `).join("");
+
+        document.getElementById("about-legal").innerHTML = VCW_CONTENT.legalCards.map(l => `
+          <article class="card">
+            <span class="badge badge--amber" style="align-self:flex-start;margin-bottom:12px;">${VCW.esc(isEn ? l.badgeEn : l.badgeId)}</span>
+            <h3>${VCW.esc(isEn ? l.titleEn : l.titleId)}</h3>
+            <p style="margin:0;">${VCW.esc(isEn ? l.descEn : l.descId)}</p>
+          </article>
+        `).join("");
+
+        renderOrgDetail();
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        document.getElementById("org-tree").addEventListener("click", e => {
+          const btn = e.target.closest("[data-org]");
+          if (!btn) return;
+          activeOrgKey = btn.dataset.org;
+          renderOrgDetail();
+        });
+        renderAbout();
+        VCW.onLangChange(renderAbout);
+      });
+    })();
+  </script>
+</body>
+</html>
